@@ -17,7 +17,7 @@ Resources:
   myVPC:
     Type: AWS::EC2::VPC
     Properties:
-      CidrBlock: 12.0.1.1/17
+      CidrBlock: 14.1.3.2/12
       EnableDnsSupport: 'false'
       EnableDnsHostnames: 'false'
       Tags:
